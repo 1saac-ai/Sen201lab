@@ -1,0 +1,4 @@
+What is Software Engineering?
+By Awe Akindeji Isaac
+VUG/SEN/24/11540
+Software Engineering refers to the systematic application of engineering principles and techniques to the design, development and maintenance of Software products that are suitable for commercial use. It invoves using strctured approach like requirement gathering, coding, testing and maintenance.
